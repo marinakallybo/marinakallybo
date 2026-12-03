@@ -1,14 +1,14 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0b2545,100:2e6393&height=200&section=header&text=Marina%20Kally&fontSize=50&fontColor=ffffff&fontAlignY=38&animation=fadeIn">
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:dbe9f6,100:2e6393&height=200&section=header&text=Marina%20Kally&fontSize=50&fontColor=0d1117&fontAlignY=38&animation=fadeIn">
-  <img alt="header" width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0b2545,100:2e6393&height=200&section=header&text=Marina%20Kally&fontSize=50&fontColor=ffffff&fontAlignY=38&animation=fadeIn">
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0b2545%2C100:2e6393&height=190&section=header&text=Marina%20Kally&fontSize=50&fontColor=ffffff&fontAlignY=38&animation=fadeIn">
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:dbe9f6%2C100:2e6393&height=190&section=header&text=Marina%20Kally&fontSize=50&fontColor=0d1117&fontAlignY=38&animation=fadeIn">
+  <img alt="header" width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0b2545,100:2e6393&height=190&section=header&text=Marina%20Kally&fontSize=50&fontColor=ffffff&fontAlignY=38&animation=fadeIn">
 </picture>
 
-<img alt="Typing SVG" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1500&color=2e6393&center=true&vCenter=true&width=560&height=30&lines=Estagi%C3%A1ria+de+Ci%C3%AAncia+de+Dados+%40+Ita%C3%BA;Estudando+previs%C3%A3o+clim%C3%A1tica;Focando+em+energia+e%C3%B3lica;Rumo+%C3%A0+pesquisa+em+Ci%C3%AAncia+de+Dados" />
+<img alt="Typing SVG" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1500&color=2e6393&center=true&width=560&height=90&lines=Estagi%C3%A1ria+de+Ci%C3%AAncia+de+Dados+%40+Ita%C3%BA;Foco+em+modelagem+aplicada+%C3%A0+meteorologia" />
 
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-%230d1117.svg?style=for-the-badge&logo=linkedin&logoColor=4FC3F7)](https://www.linkedin.com/in/marina-kally-695535252/) [![Gmail](https://img.shields.io/badge/GMAIL-%230d1117.svg?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:marinakallybo@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-%230d1117.svg?style=for-the-badge&logo=linkedin&logoColor=4FC3F7)](https://www.linkedin.com/in/marina-kally-695535252/) [![Gmail](https://img.shields.io/badge/GMAIL-%230d1117.svg?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:marinakally@gmail.com)
 
 </div>
 
