@@ -1,12 +1,18 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0b2545%2C100:2e6393&height=190&section=header&text=Marina%20Kally&fontSize=50&fontColor=ffffff&fontAlignY=38&animation=fadeIn">
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:dbe9f6%2C100:2e6393&height=190&section=header&text=Marina%20Kally&fontSize=50&fontColor=0d1117&fontAlignY=38&animation=fadeIn">
-  <img alt="header" width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0b2545,100:2e6393&height=190&section=header&text=Marina%20Kally&fontSize=50&fontColor=ffffff&fontAlignY=38&animation=fadeIn">
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0b2545%2C100:2e6393&height=120&section=header">
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:dbe9f6%2C100:2e6393&height=120&section=header">
+  <img alt="header" width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0b2545,100:2e6393&height=120&section=header">
 </picture>
 
-<img alt="Typing SVG" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1500&color=2e6393&center=true&width=560&height=90&lines=Estagi%C3%A1ria+de+Ci%C3%AAncia+de+Dados+%40+Ita%C3%BA;Foco+em+modelagem+aplicada+%C3%A0+meteorologia" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Quicksand&weight=700&size=44&color=ffffff&center=true&width=500&height=70&repeat=false&lines=Marina+Kally">
+  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Quicksand&weight=700&size=44&color=0d1117&center=true&width=500&height=70&repeat=false&lines=Marina+Kally">
+  <img alt="Marina Kally" src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=700&size=44&color=ffffff&center=true&width=500&height=70&repeat=false&lines=Marina+Kally">
+</picture>
+
+<img alt="Typing SVG" src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=500&size=18&pause=1500&color=2e6393&center=true&width=560&height=50&lines=Estagi%C3%A1ria+de+Ci%C3%AAncia+de+Dados+%40+Ita%C3%BA;Foco+em+modelagem+aplicada+%C3%A0+meteorologia" />
 
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-%230d1117.svg?style=for-the-badge&logo=linkedin&logoColor=4FC3F7)](https://www.linkedin.com/in/marina-kally-695535252/) [![Gmail](https://img.shields.io/badge/GMAIL-%230d1117.svg?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:marinakally@gmail.com)
 
