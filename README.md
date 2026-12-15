@@ -12,8 +12,6 @@
   <img alt="Marina Kally" src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=700&size=44&color=ffffff&center=true&width=500&height=70&repeat=false&lines=Marina+Kally">
 </picture>
 
-<img alt="Typing SVG" src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=500&size=18&pause=1500&color=2e6393&center=true&width=560&height=50&lines=Estagi%C3%A1ria+de+Ci%C3%AAncia+de+Dados+%40+Ita%C3%BA;Foco+em+modelagem+aplicada+%C3%A0+meteorologia" />
-
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-%230d1117.svg?style=for-the-badge&logo=linkedin&logoColor=4FC3F7)](https://www.linkedin.com/in/marina-kally-695535252/) [![Gmail](https://img.shields.io/badge/GMAIL-%230d1117.svg?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:marinakally@gmail.com)
 
 </div>
